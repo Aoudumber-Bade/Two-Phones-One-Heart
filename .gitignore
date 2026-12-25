@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.env*
+.dev.vars*
+.sites-runtime/
+.wrangler/
+*.log
+*.tgz
+outputs/
